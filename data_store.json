@@ -1,0 +1,923 @@
+{
+  "users": [
+    {
+      "id": "usr_student_1",
+      "name": "Rahul Sharma",
+      "email": "rahul@college.edu",
+      "passwordHash": "$2b$10$xbAyWDKw2EZBD6s8S/VVmOgdcnUmbfXfLG664NJsQGaU9UsMgvzyi",
+      "role": "student",
+      "isVerified": true,
+      "verificationStatus": "none",
+      "college": "Delhi Technological University (DTU)",
+      "phone": "+91 98765 43210",
+      "roommatePrefs": {
+        "sleepSchedule": "early",
+        "diet": "veg",
+        "smoking": "no",
+        "studyHabits": "moderate",
+        "cleanliness": "neat_freak",
+        "guestPolicy": "no_parties",
+        "foodSharing": "independent",
+        "budgetMin": 6000,
+        "budgetMax": 11000,
+        "interests": [
+          "Coding",
+          "Tech Projects",
+          "Gym & Fitness",
+          "Reading"
+        ],
+        "lookingForRoommate": true
+      },
+      "ratingAvg": 4.8,
+      "ratingCount": 3,
+      "createdAt": "2026-09-13T04:51:57.758Z",
+      "updatedAt": "2026-12-07T08:24:12.647Z",
+      "__v": 0
+    },
+    {
+      "id": "usr_student_2",
+      "name": "Priya Verma",
+      "email": "priya@college.edu",
+      "passwordHash": "$2b$10$xbAyWDKw2EZBD6s8S/VVmOgdcnUmbfXfLG664NJsQGaU9UsMgvzyi",
+      "role": "student",
+      "isVerified": true,
+      "verificationStatus": "none",
+      "college": "Netaji Subhas University of Technology (NSUT)",
+      "phone": "+91 98123 45678",
+      "roommatePrefs": {
+        "sleepSchedule": "late",
+        "diet": "both",
+        "smoking": "occasional",
+        "studyHabits": "social",
+        "cleanliness": "moderate",
+        "guestPolicy": "weekends_only",
+        "foodSharing": "cook_together",
+        "budgetMin": 8000,
+        "budgetMax": 14000,
+        "interests": [
+          "Music",
+          "Debating",
+          "Movies & Netflix",
+          "Cooking"
+        ],
+        "lookingForRoommate": true
+      },
+      "ratingAvg": 4.5,
+      "ratingCount": 2,
+      "createdAt": "2026-09-18T04:51:57.759Z",
+      "updatedAt": "2026-10-11T04:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "usr_student_3",
+      "name": "Aman Patel",
+      "email": "aman@college.edu",
+      "passwordHash": "$2b$10$xbAyWDKw2EZBD6s8S/VVmOgdcnUmbfXfLG664NJsQGaU9UsMgvzyi",
+      "role": "student",
+      "isVerified": true,
+      "verificationStatus": "none",
+      "college": "Delhi Technological University (DTU)",
+      "phone": "+91 99222 33445",
+      "roommatePrefs": {
+        "sleepSchedule": "flexible",
+        "diet": "veg",
+        "smoking": "no",
+        "studyHabits": "moderate",
+        "cleanliness": "neat_freak",
+        "guestPolicy": "weekends_only",
+        "foodSharing": "cook_together",
+        "budgetMin": 7000,
+        "budgetMax": 12000,
+        "interests": [
+          "Coding",
+          "Gaming",
+          "Gym & Fitness",
+          "Cricket"
+        ],
+        "lookingForRoommate": true
+      },
+      "ratingAvg": 4.9,
+      "ratingCount": 4,
+      "createdAt": "2026-09-23T04:51:57.759Z",
+      "updatedAt": "2026-10-12T04:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "usr_student_4",
+      "name": "Sneha Sen",
+      "email": "sneha@college.edu",
+      "passwordHash": "$2b$10$xbAyWDKw2EZBD6s8S/VVmOgdcnUmbfXfLG664NJsQGaU9UsMgvzyi",
+      "role": "student",
+      "isVerified": true,
+      "verificationStatus": "none",
+      "college": "Delhi Technological University (DTU)",
+      "phone": "+91 98101 23456",
+      "roommatePrefs": {
+        "sleepSchedule": "early",
+        "diet": "veg",
+        "smoking": "no",
+        "studyHabits": "quiet",
+        "cleanliness": "neat_freak",
+        "guestPolicy": "no_parties",
+        "foodSharing": "mess_tiffin",
+        "budgetMin": 6500,
+        "budgetMax": 10500,
+        "interests": [
+          "Coding",
+          "Reading",
+          "Photography",
+          "Badminton"
+        ],
+        "lookingForRoommate": true
+      },
+      "ratingAvg": 4.9,
+      "ratingCount": 5,
+      "createdAt": "2026-09-25T04:51:57.759Z",
+      "updatedAt": "2026-10-11T04:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "usr_owner_1",
+      "name": "Vikram Malhotra",
+      "email": "vikram@staynest.com",
+      "passwordHash": "$2b$10$xbAyWDKw2EZBD6s8S/VVmOgdcnUmbfXfLG664NJsQGaU9UsMgvzyi",
+      "role": "owner",
+      "isVerified": true,
+      "verificationDocUrl": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=600",
+      "verificationStatus": "approved",
+      "college": "DTU Alum",
+      "phone": "+91 98990 11223",
+      "roommatePrefs": {
+        "interests": [],
+        "lookingForRoommate": false
+      },
+      "ratingAvg": 4.2,
+      "ratingCount": 6,
+      "createdAt": "2026-08-14T04:51:57.759Z",
+      "updatedAt": "2026-10-11T04:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "usr_owner_2",
+      "name": "Suresh Raina",
+      "email": "suresh@staynest.com",
+      "passwordHash": "$2b$10$xbAyWDKw2EZBD6s8S/VVmOgdcnUmbfXfLG664NJsQGaU9UsMgvzyi",
+      "role": "owner",
+      "isVerified": false,
+      "verificationDocUrl": "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=600",
+      "verificationStatus": "pending",
+      "college": "Rohini Estate Owner",
+      "phone": "+91 97110 55443",
+      "roommatePrefs": {
+        "interests": [],
+        "lookingForRoommate": false
+      },
+      "ratingAvg": 0,
+      "ratingCount": 0,
+      "createdAt": "2026-10-03T04:51:57.759Z",
+      "updatedAt": "2026-10-12T04:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "usr_mess_1",
+      "name": "Ramesh Gupta (Annapurna Tiffin)",
+      "email": "annapurna@staynest.com",
+      "passwordHash": "$2b$10$xbAyWDKw2EZBD6s8S/VVmOgdcnUmbfXfLG664NJsQGaU9UsMgvzyi",
+      "role": "mess_provider",
+      "isVerified": true,
+      "verificationStatus": "none",
+      "college": "Campus Kitchen Partner",
+      "phone": "+91 98111 22334",
+      "roommatePrefs": {
+        "interests": [],
+        "lookingForRoommate": false
+      },
+      "ratingAvg": 4.3,
+      "ratingCount": 14,
+      "createdAt": "2026-09-03T04:51:57.759Z",
+      "updatedAt": "2026-10-13T04:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "usr_admin_1",
+      "name": "Admin Moderator",
+      "email": "admin@staynest.com",
+      "passwordHash": "$2b$10$xbAyWDKw2EZBD6s8S/VVmOgdcnUmbfXfLG664NJsQGaU9UsMgvzyi",
+      "role": "admin",
+      "isVerified": true,
+      "verificationStatus": "none",
+      "college": "StayNest Administration",
+      "phone": "+91 11 2345 6789",
+      "roommatePrefs": {
+        "interests": [],
+        "lookingForRoommate": false
+      },
+      "ratingAvg": 0,
+      "ratingCount": 0,
+      "createdAt": "2026-07-05T04:51:57.759Z",
+      "updatedAt": "2026-10-13T04:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "usr_1791871147485_lp6pg",
+      "name": "Test Mess Provider",
+      "email": "provider_test@mess.com",
+      "passwordHash": "$2b$10$JROfTGuK3akDNlQnDx09E.aRGEMOYaGZnEulou/X8GNpmSH/Y1Izy",
+      "role": "mess_provider",
+      "isVerified": false,
+      "verificationStatus": "approved",
+      "college": "",
+      "phone": "",
+      "roommatePrefs": {
+        "interests": [],
+        "lookingForRoommate": false
+      },
+      "ratingAvg": 0,
+      "ratingCount": 0,
+      "createdAt": "2026-10-13T05:59:07.485Z",
+      "updatedAt": "2026-10-13T05:59:07.485Z",
+      "__v": 0
+    },
+    {
+      "id": "usr_1796618869404_7w3wv",
+      "name": "Smit Gedam",
+      "email": "gedamsmit1029@gmail.com",
+      "passwordHash": "$2b$10$4Dx7Dt9kYJ5JK7iJ9nrKge0FpiRHhJXB8jitotgBy8pC5ymjIEi6e",
+      "role": "student",
+      "isVerified": true,
+      "verificationStatus": "approved",
+      "college": "Pimpri Chinchwad University",
+      "phone": "8767448207",
+      "roommatePrefs": {
+        "sleepSchedule": "flexible",
+        "diet": "both",
+        "smoking": "no",
+        "studyHabits": "moderate",
+        "lookingForRoommate": true
+      },
+      "ratingAvg": 0,
+      "ratingCount": 0,
+      "createdAt": "2026-12-07T04:47:49.404Z",
+      "updatedAt": "2026-12-07T04:47:49.404Z"
+    }
+  ],
+  "properties": [
+    {
+      "id": "prop_1",
+      "ownerId": "usr_owner_1",
+      "title": "Sunrise PG near Gate 2",
+      "description": "Well-maintained single room with high-speed 50 Mbps fiber WiFi, 24x7 power backup, study desk, attached washroom, and peaceful study atmosphere right next to DTU Gate 2.",
+      "status": "available",
+      "propertyType": "single_room",
+      "rentPerMonth": 6500,
+      "depositAmount": 10000,
+      "genderPolicy": "any",
+      "amenities": {
+        "wifi": true,
+        "wifiSpeedMbps": 50,
+        "attachedBathroom": true,
+        "furnished": true,
+        "powerBackup": true,
+        "waterSupplyHours": "6am - 10am, 6pm - 10pm",
+        "foodIncluded": true,
+        "laundry": true,
+        "parking": false,
+        "ac": true,
+        "curfewTime": "10:30 PM",
+        "petsAllowed": false
+      },
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          77.1175,
+          28.7495
+        ]
+      },
+      "address": "Plot 42, Pocket 3, Sector 17, Rohini, Delhi",
+      "nearestCollege": "Delhi Technological University (Gate 2 - 250m)",
+      "photos": [
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800",
+        "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=800",
+        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800"
+      ],
+      "ratingAvg": 4.5,
+      "ratingCount": 3,
+      "lastConfirmedAt": "2026-10-12T04:51:57.759Z",
+      "createdAt": "2026-09-18T04:51:57.759Z",
+      "updatedAt": "2026-10-13T04:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "prop_2",
+      "ownerId": "usr_owner_1",
+      "title": "Green Nest 2BHK",
+      "description": "Spacious independent 2BHK flat ideal for 2-3 students looking to room together. Modular kitchen, twin balconies, dedicated two-wheeler parking, and invertor backup.",
+      "status": "available",
+      "propertyType": "flat_2bhk",
+      "rentPerMonth": 14000,
+      "depositAmount": 20000,
+      "genderPolicy": "any",
+      "amenities": {
+        "wifi": true,
+        "wifiSpeedMbps": 100,
+        "attachedBathroom": true,
+        "furnished": true,
+        "powerBackup": true,
+        "waterSupplyHours": "24 Hours",
+        "foodIncluded": false,
+        "laundry": false,
+        "parking": true,
+        "ac": true,
+        "curfewTime": "No curfew",
+        "petsAllowed": true
+      },
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          77.123,
+          28.744
+        ]
+      },
+      "address": "B-Block, Sector 16, Rohini, Delhi",
+      "nearestCollege": "Delhi Technological University (DTU - 1.2 km)",
+      "photos": [
+        "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800",
+        "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800"
+      ],
+      "ratingAvg": 4.7,
+      "ratingCount": 2,
+      "lastConfirmedAt": "2026-10-09T04:51:57.759Z",
+      "createdAt": "2026-09-25T04:51:57.759Z",
+      "updatedAt": "2026-10-13T04:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "prop_3",
+      "ownerId": "usr_owner_1",
+      "title": "Scholars Room",
+      "description": "Budget-friendly shared room for 2 students. Includes clean twin single beds, study lamps, wooden wardrobes, and high-speed WiFi. RO drinking water on premise.",
+      "status": "available",
+      "propertyType": "shared_room",
+      "rentPerMonth": 5200,
+      "depositAmount": 8000,
+      "genderPolicy": "male_only",
+      "amenities": {
+        "wifi": true,
+        "wifiSpeedMbps": 30,
+        "attachedBathroom": false,
+        "furnished": true,
+        "powerBackup": true,
+        "waterSupplyHours": "6am - 9am, 7pm - 10pm",
+        "foodIncluded": false,
+        "laundry": true,
+        "parking": false,
+        "ac": false,
+        "curfewTime": "10:00 PM",
+        "petsAllowed": false
+      },
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          77.111,
+          28.753
+        ]
+      },
+      "address": "Street 4, Shahbad Daulatpur, near DTU Main Gate, Delhi",
+      "nearestCollege": "Delhi Technological University (DTU - 400m)",
+      "photos": [
+        "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=800",
+        "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=800"
+      ],
+      "ratingAvg": 4.3,
+      "ratingCount": 4,
+      "lastConfirmedAt": "2026-10-05T04:51:57.759Z",
+      "createdAt": "2026-09-08T04:51:57.759Z",
+      "updatedAt": "2026-10-13T04:51:57.759Z",
+      "__v": 0
+    }
+  ],
+  "messProviders": [
+    {
+      "id": "mess_3",
+      "ownerId": "usr_mess_1",
+      "name": "Campus Meals",
+      "description": "Nutritious meals designed for college students with protein-rich options, fresh rotis, and hygienic kitchen inspections.",
+      "dietType": "non-veg",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          77.128,
+          28.741
+        ]
+      },
+      "address": "Main Market, Bawana Road, Delhi",
+      "deliveryRadiusKm": 6,
+      "plans": [
+        {
+          "name": "3 Meals Comprehensive",
+          "pricePerMonth": 3400,
+          "mealsIncluded": [
+            "Breakfast",
+            "Lunch",
+            "Dinner"
+          ],
+          "_id": "6ace91f4b300e61c3eb5dfa3"
+        }
+      ],
+      "trialMealAvailable": false,
+      "ratingAvg": 3.8,
+      "ratingCount": 9,
+      "active": true,
+      "createdAt": "2026-09-28T04:51:57.759Z",
+      "updatedAt": "2026-10-13T04:51:57.759Z",
+      "menuTimetable": [],
+      "__v": 0
+    },
+    {
+      "id": "mess_1792732431711_nlvp",
+      "ownerId": "usr_mess_1",
+      "name": "Sampurna Mess Services",
+      "description": "",
+      "dietType": "both",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          76.98077,
+          28.67688
+        ]
+      },
+      "address": "Delhi, India",
+      "deliveryRadiusKm": 5,
+      "plans": [
+        {
+          "name": "Lunch + Dinner Regular",
+          "pricePerMonth": 800,
+          "mealsIncluded": [
+            "Lunch",
+            "Dinner"
+          ]
+        }
+      ],
+      "trialMealAvailable": true,
+      "trialMealPrice": 60,
+      "ratingAvg": 4.2,
+      "ratingCount": 1,
+      "active": true,
+      "createdAt": "2026-10-23T05:13:51.711Z",
+      "updatedAt": "2026-10-23T05:13:51.711Z"
+    }
+  ],
+  "bookingRequests": [
+    {
+      "id": "bk_1",
+      "propertyId": "prop_1",
+      "studentId": "usr_student_1",
+      "ownerId": "usr_owner_1",
+      "moveInDate": "2026-11-01",
+      "durationMonths": 3,
+      "headcount": 1,
+      "message": "Hi Vikram ji, I am a 3rd year B.Tech student at DTU. Looking to shift by 1st Nov. Can we arrange a visit this weekend?",
+      "status": "pending",
+      "createdAt": "2026-10-11T04:51:57.759Z",
+      "updatedAt": "2026-10-11T04:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "bk_2",
+      "propertyId": "prop_2",
+      "studentId": "usr_student_2",
+      "ownerId": "usr_owner_1",
+      "moveInDate": "2026-11-15",
+      "durationMonths": 6,
+      "headcount": 2,
+      "message": "Looking for a 2BHK for me and my classmate. We are quiet and focused on studies.",
+      "status": "accepted",
+      "createdAt": "2026-10-06T04:51:57.759Z",
+      "updatedAt": "2026-10-10T04:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "bk_3",
+      "propertyId": "prop_3",
+      "studentId": "usr_student_3",
+      "ownerId": "usr_owner_1",
+      "moveInDate": "2026-09-01",
+      "durationMonths": 2,
+      "headcount": 1,
+      "message": "Completed internship stay for 2 months near DTU.",
+      "status": "completed_stay",
+      "createdAt": "2026-08-14T04:51:57.759Z",
+      "updatedAt": "2026-10-03T04:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "bk_1792440882084_cn6u",
+      "propertyId": "prop_1",
+      "studentId": "usr_student_1",
+      "ownerId": "usr_owner_1",
+      "moveInDate": "2026-11-01",
+      "durationMonths": 6,
+      "headcount": 1,
+      "message": "Hardcore testing booking flow request",
+      "status": "cancelled",
+      "createdAt": "2026-10-19T20:14:42.084Z",
+      "updatedAt": "2026-12-07T08:22:54.205Z"
+    },
+    {
+      "id": "bk_1796631955583_vfe2",
+      "propertyId": "prop_3",
+      "studentId": "usr_student_1",
+      "ownerId": "usr_owner_1",
+      "moveInDate": "2026-12-12",
+      "durationMonths": 11,
+      "headcount": 3,
+      "message": "",
+      "status": "pending",
+      "createdAt": "2026-12-07T08:25:55.583Z",
+      "updatedAt": "2026-12-07T08:25:55.583Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev_1",
+      "bookingRequestId": "bk_3",
+      "propertyId": "prop_3",
+      "authorId": "usr_student_3",
+      "score": 5,
+      "text": "Great stay! Clean rooms, cooperative owner, and WiFi was very stable throughout exam week.",
+      "createdAt": "2026-10-04T04:51:57.759Z",
+      "updatedAt": "2026-10-04T04:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "rev_2",
+      "bookingRequestId": "bk_prev_1",
+      "propertyId": "prop_1",
+      "authorId": "usr_student_2",
+      "score": 4,
+      "text": "Super close to Gate 2. Food included was hearty and landlord responded quickly to power backup switch.",
+      "createdAt": "2026-09-23T04:51:57.759Z",
+      "updatedAt": "2026-09-23T04:51:57.759Z",
+      "__v": 0
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_1",
+      "threadId": "usr_owner_1_usr_student_1_prop_1",
+      "senderId": "usr_student_1",
+      "recipientId": "usr_owner_1",
+      "propertyId": "prop_1",
+      "text": "Is the room still free for next semester?",
+      "readAt": "2026-10-13T03:45:17.759Z",
+      "createdAt": "2026-10-13T03:28:37.759Z",
+      "__v": 0
+    },
+    {
+      "id": "msg_2",
+      "threadId": "usr_owner_1_usr_student_1_prop_1",
+      "senderId": "usr_owner_1",
+      "recipientId": "usr_student_1",
+      "propertyId": "prop_1",
+      "text": "Yes Rahul, you can visit this week to check the room.",
+      "readAt": "2026-10-13T04:18:37.759Z",
+      "createdAt": "2026-10-13T04:01:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "msg_3",
+      "threadId": "usr_owner_1_usr_student_1_prop_1",
+      "senderId": "usr_student_1",
+      "recipientId": "usr_owner_1",
+      "propertyId": "prop_1",
+      "text": "Great, I will send a booking request through the portal!",
+      "readAt": "2026-12-07T17:12:03.021Z",
+      "createdAt": "2026-10-13T04:35:17.759Z",
+      "__v": 0
+    },
+    {
+      "id": "msg_4",
+      "threadId": "usr_student_1_usr_student_3_general",
+      "senderId": "usr_student_3",
+      "recipientId": "usr_student_1",
+      "text": "Hey Rahul, saw you also have early sleep schedule and quiet study habits. Want to team up for a 2BHK?",
+      "readAt": "2026-10-23T05:16:13.214Z",
+      "createdAt": "2026-10-13T04:38:37.759Z",
+      "__v": 0
+    },
+    {
+      "id": "msg_1796663474332_u9ws",
+      "threadId": "usr_owner_1_usr_student_1_prop_1",
+      "senderId": "usr_student_1",
+      "recipientId": "usr_owner_1",
+      "propertyId": "prop_1",
+      "text": "hi",
+      "readAt": "2026-12-07T17:12:03.021Z",
+      "createdAt": "2026-12-07T17:11:14.332Z"
+    },
+    {
+      "id": "msg_1796663549820_5616",
+      "threadId": "usr_owner_1_usr_student_1_prop_1",
+      "senderId": "usr_owner_1",
+      "recipientId": "usr_student_1",
+      "propertyId": "prop_1",
+      "text": "Hi whats up",
+      "readAt": "2026-12-07T17:12:34.248Z",
+      "createdAt": "2026-12-07T17:12:29.820Z"
+    },
+    {
+      "id": "msg_1796663761589_o19s",
+      "threadId": "usr_owner_1_usr_student_1_prop_1",
+      "senderId": "usr_student_1",
+      "recipientId": "usr_owner_1",
+      "propertyId": "prop_1",
+      "text": "hello",
+      "readAt": null,
+      "createdAt": "2026-12-07T17:16:01.589Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep_1",
+      "propertyId": "prop_2",
+      "reporterId": "usr_student_1",
+      "reason": "Wrong details",
+      "details": "The deposit listed was different when I spoke over call. Please verify.",
+      "status": "pending",
+      "createdAt": "2026-10-12T04:51:57.759Z",
+      "__v": 0
+    }
+  ],
+  "maintenanceTickets": [
+    {
+      "id": "tk_1",
+      "propertyId": "prop_1",
+      "propertyTitle": "Sunrise PG near Gate 2",
+      "studentId": "usr_student_1",
+      "studentName": "Rahul Sharma",
+      "roomNo": "Room 204",
+      "category": "plumbing",
+      "priority": "high",
+      "title": "Washroom tap dripping & slow shower pressure",
+      "description": "The cold water tap in attached washroom is constantly leaking and causing water wastage. Shower pressure dropped yesterday.",
+      "status": "in_progress",
+      "assignedTechnician": "Manoj Kumar (Plumber - +91 98112 34567)",
+      "resolutionNotes": "Technician scheduled for 4:00 PM today with replacement ceramic valve.",
+      "createdAt": "2026-10-12T10:51:57.759Z",
+      "updatedAt": "2026-10-13T00:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "tk_2",
+      "propertyId": "prop_1",
+      "propertyTitle": "Sunrise PG near Gate 2",
+      "studentId": "usr_student_3",
+      "studentName": "Aman Patel",
+      "roomNo": "Room 205",
+      "category": "wifi",
+      "priority": "medium",
+      "title": "2nd Floor Wi-Fi router packet loss",
+      "description": "The router on 2nd floor drops connection during evening study hours (8 PM - 11 PM). Please check adapter or reset channel.",
+      "status": "pending",
+      "createdAt": "2026-10-12T23:51:57.759Z",
+      "updatedAt": "2026-10-12T23:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "tk_3",
+      "propertyId": "prop_2",
+      "propertyTitle": "Greenwood 2BHK Student Flat",
+      "studentId": "usr_student_2",
+      "studentName": "Priya Verma",
+      "roomNo": "Flat 302",
+      "category": "electrical",
+      "priority": "low",
+      "title": "Bedroom ceiling fan regulator replacement",
+      "description": "Regulator knob was loose and only running on maximum speed 5. Requested electronic stepless regulator.",
+      "status": "resolved",
+      "assignedTechnician": "Dinesh (Electrician)",
+      "resolutionNotes": "Replaced with Anchor Roma 5-step modular regulator. Tested and working fine.",
+      "createdAt": "2026-10-09T04:51:57.759Z",
+      "updatedAt": "2026-10-12T04:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "maint_1792440882091_31gs",
+      "propertyId": "prop_1",
+      "studentId": "usr_student_1",
+      "studentName": "Rahul Sharma",
+      "roomNo": "Flat/Room",
+      "category": "wifi",
+      "priority": "medium",
+      "title": "Router packet loss in study corner",
+      "description": "WiFi dropping during late night lectures",
+      "status": "pending",
+      "createdAt": "2026-10-19T20:14:42.091Z",
+      "updatedAt": "2026-10-19T20:14:42.091Z"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp_1",
+      "title": "October Shared 2BHK Flat Rent",
+      "category": "rent",
+      "amount": 16000,
+      "paidBy": {
+        "id": "usr_student_1",
+        "name": "Rahul Sharma"
+      },
+      "splitAmong": [
+        {
+          "id": "usr_student_1",
+          "name": "Rahul Sharma",
+          "share": 8000,
+          "settled": true,
+          "_id": "6ace91f4b300e61c3eb5dfb2"
+        },
+        {
+          "id": "usr_student_3",
+          "name": "Aman Patel",
+          "share": 8000,
+          "settled": false,
+          "_id": "6ace91f4b300e61c3eb5dfb3"
+        }
+      ],
+      "upiId": "rahulsharma@oksbi",
+      "date": "2026-10-01",
+      "createdAt": "2026-10-02T04:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "exp_2",
+      "title": "BSES TPDDL Electricity & Sub-meter",
+      "category": "electricity",
+      "amount": 1940,
+      "paidBy": {
+        "id": "usr_student_3",
+        "name": "Aman Patel"
+      },
+      "splitAmong": [
+        {
+          "id": "usr_student_1",
+          "name": "Rahul Sharma",
+          "share": 970,
+          "settled": true,
+          "_id": "6ace91f4b300e61c3eb5dfb5"
+        },
+        {
+          "id": "usr_student_3",
+          "name": "Aman Patel",
+          "share": 970,
+          "settled": true,
+          "_id": "6ace91f4b300e61c3eb5dfb6"
+        }
+      ],
+      "upiId": "amanpatel@paytm",
+      "date": "2026-10-05",
+      "createdAt": "2026-10-06T04:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "exp_3",
+      "title": "ACT Fibernet 150 Mbps High-Speed WiFi",
+      "category": "wifi",
+      "amount": 899,
+      "paidBy": {
+        "id": "usr_student_1",
+        "name": "Rahul Sharma"
+      },
+      "splitAmong": [
+        {
+          "id": "usr_student_1",
+          "name": "Rahul Sharma",
+          "share": 450,
+          "settled": true,
+          "_id": "6ace91f4b300e61c3eb5dfb8"
+        },
+        {
+          "id": "usr_student_3",
+          "name": "Aman Patel",
+          "share": 449,
+          "settled": false,
+          "_id": "6ace91f4b300e61c3eb5dfb9"
+        }
+      ],
+      "upiId": "rahulsharma@oksbi",
+      "date": "2026-10-08",
+      "createdAt": "2026-10-09T04:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "exp_4",
+      "title": "Weekly 20L RO Water Cans & Kitchen Essentials",
+      "category": "water",
+      "amount": 680,
+      "paidBy": {
+        "id": "usr_student_1",
+        "name": "Rahul Sharma"
+      },
+      "splitAmong": [
+        {
+          "id": "usr_student_1",
+          "name": "Rahul Sharma",
+          "share": 340,
+          "settled": true,
+          "_id": "6ace91f4b300e61c3eb5dfbb"
+        },
+        {
+          "id": "usr_student_3",
+          "name": "Aman Patel",
+          "share": 340,
+          "settled": false,
+          "_id": "6ace91f4b300e61c3eb5dfbc"
+        }
+      ],
+      "upiId": "rahulsharma@oksbi",
+      "date": "2026-10-10",
+      "createdAt": "2026-10-11T04:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "exp_1792440882094_dpyu",
+      "title": "Broadband Fiber Bill",
+      "category": "other",
+      "amount": 1200,
+      "paidBy": {
+        "id": "usr_student_1",
+        "name": "Rahul Sharma"
+      },
+      "splitAmong": [
+        {
+          "id": "usr_student_1",
+          "name": "Rahul Sharma",
+          "share": 600,
+          "settled": true
+        },
+        {
+          "id": "usr_student_2",
+          "name": "Priya Verma",
+          "share": 600,
+          "settled": false
+        }
+      ],
+      "upiId": "919876543210@upi",
+      "date": "2026-10-19",
+      "createdAt": "2026-10-19T20:14:42.094Z"
+    }
+  ],
+  "mealVotes": [
+    {
+      "id": "mv_1791917301477_5kyr",
+      "messProviderId": "mess_3",
+      "mealType": "lunch",
+      "userId": "usr_student_1",
+      "vote": "down",
+      "createdAt": "2026-10-13T18:48:21.477Z",
+      "__v": 0
+    }
+  ],
+  "safetyReviews": [
+    {
+      "id": "sr_1",
+      "propertyId": "prop_1",
+      "studentId": "usr_student_1",
+      "studentName": "Rahul Sharma",
+      "overallScore": 9.3,
+      "streetLightingScore": 5,
+      "securityGuardsScore": 5,
+      "femaleFriendlyScore": 5,
+      "nightWalkability": "well_lit",
+      "tips": "Approach road directly faces DTU Gate 2. Brightly illuminated LED lights all night. Guard stays active at the barrier with visitor log.",
+      "createdAt": "2026-10-01T04:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "sr_2",
+      "propertyId": "prop_2",
+      "studentId": "usr_student_2",
+      "studentName": "Priya Verma",
+      "overallScore": 8.8,
+      "streetLightingScore": 4,
+      "securityGuardsScore": 4,
+      "femaleFriendlyScore": 5,
+      "nightWalkability": "safe",
+      "tips": "E-rickshaws available right up to entrance till 10:30 PM. Apollo 24/7 chemist is only 150m down the lane. Very comfortable for female students.",
+      "createdAt": "2026-10-05T04:51:57.759Z",
+      "__v": 0
+    },
+    {
+      "id": "sr_3",
+      "propertyId": "prop_3",
+      "studentId": "usr_student_3",
+      "studentName": "Aman Patel",
+      "overallScore": 8.6,
+      "streetLightingScore": 4,
+      "securityGuardsScore": 5,
+      "femaleFriendlyScore": 4,
+      "nightWalkability": "safe",
+      "tips": "Gated colony with boom barrier. CCTV camera installed at building entrance. Safe neighborhood for late library returns.",
+      "createdAt": "2026-10-08T04:51:57.759Z",
+      "__v": 0
+    }
+  ]
+}
